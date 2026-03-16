@@ -566,7 +566,7 @@ export default function Landing() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button
               size="lg"
-              className="gradient-primary text-primary-foreground font-bold glow-primary h-13 px-10 text-base"
+              className="gradient-primary text-primary-foreground font-bold glow-primary h-12 px-10 text-base"
               asChild
             >
               <Link to="/signup">
@@ -576,7 +576,7 @@ export default function Landing() {
             <Button
               size="lg"
               variant="outline"
-              className="h-13 px-10 text-base border-border/60 hover:bg-surface-2 hover:border-primary/30"
+              className="h-12 px-10 text-base border-border/60 hover:bg-surface-2 hover:border-primary/30"
               asChild
             >
               <Link to="/login">Sign In</Link>
