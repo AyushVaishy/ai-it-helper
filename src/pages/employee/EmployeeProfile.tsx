@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import {
   User, Mail, Building2, Briefcase, Ticket,
   MessageSquare, CheckCircle2, Clock, Save, Camera,
-  Shield, Bell, Key, LogOut, ChevronRight,
+  Shield, Bell, Key, LogOut, ChevronRight, Monitor,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
