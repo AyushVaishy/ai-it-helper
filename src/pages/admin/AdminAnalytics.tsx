@@ -15,7 +15,7 @@ const monthlyData = [
 
 const deptPerf = [
   { dept: "Engineering", tickets: 88, aiResolved: 79 },
-  { dept: "Sales", dept2: "Sales", tickets: 54, aiResolved: 49 },
+  { dept: "Sales", tickets: 54, aiResolved: 49 },
   { dept: "HR", tickets: 28, aiResolved: 22 },
   { dept: "Finance", tickets: 31, aiResolved: 27 },
   { dept: "Design", tickets: 24, aiResolved: 22 },
