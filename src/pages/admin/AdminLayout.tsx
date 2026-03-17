@@ -55,7 +55,6 @@ export default function AdminLayout() {
     <div className="min-h-screen bg-background flex w-full">
       {/* ── SIDEBAR ── */}
       <aside
-        style={{ background: "#0F172A" }}
         className={`${
           sidebarOpen ? "w-[240px]" : "w-[64px]"
         } transition-all duration-300 flex flex-col shrink-0 relative border-r`}
