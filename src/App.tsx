@@ -14,6 +14,17 @@ import MyTickets from "./pages/employee/MyTickets.tsx";
 import KnowledgeBase from "./pages/employee/KnowledgeBase.tsx";
 import RequestAccess from "./pages/employee/RequestAccess.tsx";
 import EmployeeProfile from "./pages/employee/EmployeeProfile.tsx";
+import AdminLayout from "./pages/admin/AdminLayout.tsx";
+import AdminHome from "./pages/admin/AdminHome.tsx";
+import AdminAIAssistant from "./pages/admin/AdminAIAssistant.tsx";
+import AdminTickets from "./pages/admin/AdminTickets.tsx";
+import AdminEmployees from "./pages/admin/AdminEmployees.tsx";
+import AdminDepartments from "./pages/admin/AdminDepartments.tsx";
+import AdminKnowledgeBase from "./pages/admin/AdminKnowledgeBase.tsx";
+import AdminAutomation from "./pages/admin/AdminAutomation.tsx";
+import AdminIntegrations from "./pages/admin/AdminIntegrations.tsx";
+import AdminAnalytics from "./pages/admin/AdminAnalytics.tsx";
+import AdminSettings from "./pages/admin/AdminSettings.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
