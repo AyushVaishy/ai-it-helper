@@ -111,32 +111,42 @@ export default function AdminLayout() {
 
         {/* Nav items */}
         <nav className="flex-1 py-2 px-2 space-y-0.5 overflow-y-auto">
-          {navItems.map((item) => (
-            <NavLink
-              key={item.to}
-              to={item.to}
-              end={item.end}
-              title={!sidebarOpen ? item.label : undefined}
-              className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-150 group relative text-white/50 hover:text-white"
-              activeClassName="!text-white"
-              style={{} as React.CSSProperties}
-            >
-              <item.icon className="w-4 h-4 shrink-0 transition-colors" />
-              {sidebarOpen && (
-                <>
-                  <span className="flex-1 truncate">{item.label}</span>
-                  {item.badge && (
-                    <Badge className="h-4 min-w-4 px-1 flex items-center justify-center text-[9px] bg-primary/90 text-white border-0 font-bold">
-                      {item.badge}
-                    </Badge>
-                  )}
-                </>
-              )}
-              {!sidebarOpen && item.badge && (
-                <span className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary" />
-              )}
-            </NavLink>
-          ))}
+          {navItems.map((item) => {
+            const location = useLocation();
+            const isActive = item.end ? location.pathname === item.to : location.pathname.startsWith(item.to);
+            return (
+              <Link
+                key={item.to}
+                to={item.to}
+                title={!sidebarOpen ? item.label : undefined}
+                className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-150 group relative"
+                style={{
+                  color: isActive ? "#fff" : "rgba(255,255,255,0.45)",
+                  background: isActive ? "rgba(79,70,229,0.2)" : "transparent",
+                }}
+                onMouseEnter={(e) => { if (!isActive) (e.currentTarget as HTMLAnchorElement).style.color = "#fff"; }}
+                onMouseLeave={(e) => { if (!isActive) (e.currentTarget as HTMLAnchorElement).style.color = "rgba(255,255,255,0.45)"; }}
+              >
+                {isActive && (
+                  <span className="absolute left-0 top-1/2 -translate-y-1/2 w-0.5 h-5 rounded-r" style={{ background: "#4F46E5" }} />
+                )}
+                <item.icon className="w-4 h-4 shrink-0 transition-colors" style={{ color: isActive ? "#4F46E5" : "inherit" }} />
+                {sidebarOpen && (
+                  <>
+                    <span className="flex-1 truncate">{item.label}</span>
+                    {item.badge && (
+                      <Badge className="h-4 min-w-4 px-1 flex items-center justify-center text-[9px] text-white border-0 font-bold" style={{ background: "#4F46E5" }}>
+                        {item.badge}
+                      </Badge>
+                    )}
+                  </>
+                )}
+                {!sidebarOpen && item.badge && (
+                  <span className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full" style={{ background: "#4F46E5" }} />
+                )}
+              </Link>
+            );
+          })}
         </nav>
 
         {/* Bottom */}
