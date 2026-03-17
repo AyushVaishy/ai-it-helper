@@ -1,6 +1,5 @@
 import { Outlet, useLocation, Link } from "react-router-dom";
 import { useState } from "react";
-import { NavLink } from "@/components/NavLink";
 import {
   LayoutDashboard, Bot, Ticket, Users, Building2, BookOpen,
   Zap, Plug, BarChart3, Settings, Bell, Search, ChevronDown,
