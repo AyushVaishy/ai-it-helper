@@ -48,6 +48,19 @@ const App = () => (
             <Route path="request-access" element={<RequestAccess />} />
             <Route path="profile" element={<EmployeeProfile />} />
           </Route>
+          {/* Admin Dashboard */}
+          <Route path="/admin" element={<AdminLayout />}>
+            <Route index element={<AdminHome />} />
+            <Route path="ai-assistant" element={<AdminAIAssistant />} />
+            <Route path="tickets" element={<AdminTickets />} />
+            <Route path="employees" element={<AdminEmployees />} />
+            <Route path="departments" element={<AdminDepartments />} />
+            <Route path="knowledge-base" element={<AdminKnowledgeBase />} />
+            <Route path="automation" element={<AdminAutomation />} />
+            <Route path="integrations" element={<AdminIntegrations />} />
+            <Route path="analytics" element={<AdminAnalytics />} />
+            <Route path="settings" element={<AdminSettings />} />
+          </Route>
           {/* Legacy index */}
           <Route path="/dashboard" element={<Index />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
